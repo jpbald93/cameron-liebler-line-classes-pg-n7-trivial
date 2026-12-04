@@ -1,0 +1,25 @@
+$ export PATH=$HOME/.elan/bin:$PATH
+$ lake build
+✔ [8706/8712] Built PaperCLN7.Basic
+✔ [8707/8712] Built PaperCLN7.Residue
+✔ [8708/8712] Built PaperCLN7.Quadratic
+✔ [8709/8712] Built PaperCLN7.Moments
+✔ [8710/8712] Built PaperCLN7.Table
+✔ [8711/8712] Built PaperCLN7
+Build completed successfully (8712 jobs).
+
+$ lake env lean checks/Axioms.lean
+'PaperCLN7.sum_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperCLN7.theta_identity' depends on axioms: [propext]
+'PaperCLN7.lead_coeff' depends on axioms: [propext, Quot.sound]
+'PaperCLN7.Q7_expansion' depends on axioms: [propext, Quot.sound]
+'PaperCLN7.residue_step' depends on axioms: [propext, Quot.sound]
+'PaperCLN7.quadratic_no_three_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperCLN7.table1_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperCLN7.admissible_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperCLN7.residue_classes_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperCLN7.x_sq_version' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperCLN7.x_sq_fails_for_plane_class' does not depend on any axioms
+
+$ grep -rn "sorry\|admit\|native_decide" PaperCLN7 | wc -l
+0
