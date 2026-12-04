@@ -16,7 +16,6 @@ Result: the algebraic and arithmetic core of the paper, in Lean 4 with Mathlib, 
 
 ```
 ce7c4d29b2377e6a8e0a2caaed2c68131ea90d3699e98aa2966a26c1fd01a7a4  BUILD.log
-d44977e33575af4a6a11b8358707287e2ee698c3c62eaf9520aee519d8aedab4  PIN.md
 9f33a88d8609ade5d810876136a7f61aab8b4fce008ea644f47135cbb423ff53  PaperCLN7.lean
 7ff77dec9c4181caeb601111e523b16ff6e6319558b4f25a6b8f827855aed42a  PaperCLN7/Basic.lean
 d1a82ec6c6439e560d50689f23b07f3d3e02fab36fa9d26cfbc0fe6d534094a5  PaperCLN7/Moments.lean
@@ -31,7 +30,9 @@ f132e6f9275d9b698e5113afc3f214de75a0795f229f50be6a71deda52283667  lakefile.toml
 ```
 
 The later commits of this repository add the paper, the verification record, the review reports and the
-paper checks; they do not change any file above. `git ls-tree -r e443f12` reproduces this list.
+paper checks; they do not change any file above. `git show e443f12:<path>` reproduces this list for every
+file listed. `PIN.md` is documentation, not a source file: the version in this repository records the pin
+and therefore differs from the one committed at `e443f12`.
 
 ## Axiom print
 
