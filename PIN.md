@@ -4,7 +4,7 @@
 |---|---|
 | Lean | 4.33.1 (`leanprover/lean4:v4.33.1`, commit `819816b2`) |
 | Mathlib | `0df444a360eaa60ab8c11dca51a86af692955474` |
-| tree commit | `cc1166b` (this directory is the tree; `git log -1` for the full hash) |
+| tree commit | `e443f12` (sources `cc1166b`, then pin and receipt; `git log -1` for the full hash) |
 | build | `lake build` — **8712 jobs, completed successfully**, 2026-12-04 |
 | axioms | every theorem: `propext`, `Classical.choice`, `Quot.sound` only (no `sorryAx`) |
 | forbidden tokens | `grep -rn "sorry\|admit\|native_decide" PaperCLN7` → 0 lines |

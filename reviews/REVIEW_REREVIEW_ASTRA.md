@@ -1,0 +1,13 @@
+| Finding | Re-review |
+|---|---|
+| 1. (R2) and Table 1 | **Not verified.** Neither the displayed (R2) nor Table 1 is among the revised passages. The six residue pairs in Remark 5.1 are consistent with \(\binom{x}{2}\), but that does not establish that the printed formula was corrected or that it yields the full table. |
+| 2. Class operations | **Correct and sufficient.** Nestedness makes the difference of the characteristic vectors Boolean; disjointness does the same for their sum. The stated parameters follow. |
+| 3. Converse | **Correct and sufficient.** The line sum counts \(u(u-1)\) ordered pairs of distinct points, with each point on \(\theta_2\) lines and \((q^2+1)\theta_2\) lines in total. The resulting quadratic bounds \(u\) to at most two values; affine dependence gives the same bound for \(x_T\). |
+| 4. Allowed residues | **Original issue fixed; complement wording needs clarification.** “Allowed by (R2)” no longer asserts realization, and the pairs are correct for the six smaller parameters. They are not generally the pairs for their complements: complementation sends a point count \(t\) to \(57-t\equiv1-t\pmod 8\). For example, \(42\) has pair \(\{3,7\}\), not \(\{2,6\}\). Say explicitly that the list is given for the smaller representative of each complementary pair. |
+| 5. Corollary 1.1 notation | **Revision present, but introduces an off-by-one error.** The propagation argument covers the claimed pairs \((a',b')\), but \(J_q(a';b')=J_q(a'+b',b')\) has **vector dimension \(a'+b'\)**, not \(a'+b'+1\). Thus the coverage starts at vector dimension \(5\), or projective dimension \(4\), as the base example \(J_7(3;2)\) confirms. Distinguish that base case from the higher-dimensional conclusion. |
+| 6. \(q=9\) | **Correct and sufficient.** A line has ten points, so complementation exchanges types \((5,8)\) and \((2,5)\). The conclusion is appropriately conditional on [19]. |
+| 7. Computational scope | **Sufficient for the stated concern.** The text separates computations not rerun from the dependency of Theorem A and identifies the Gavrilyuk–Matkin exclusions specifically. No new error apparent. |
+
+**VERDICT:** Targeted corrections and verification needed. The dimension error is repairable without changing the propagation argument; the major (R2) finding cannot be closed from these excerpts.
+
+**OPEN ITEMS:** Supply the rebuilt (R2) and Table 1 for direct comparison; correct the vector/projective dimension translation; label the residue pairs as those of the smaller parameters.

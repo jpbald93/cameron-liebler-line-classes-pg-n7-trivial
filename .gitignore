@@ -1,0 +1,6 @@
+.lake/
+*.olean
+papercln7.aux
+papercln7.log
+papercln7.out
+AXIOMS.log

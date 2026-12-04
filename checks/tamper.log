@@ -1,0 +1,14 @@
+baseline: build succeeded 34s
+PASS T1 res7 uses x^2 instead of C(x,2)  (build failed, 71s)
+PASS T2 q=7 polynomial coefficient -19208 -> -19209  (build failed, 161s)
+PASS T3 Theorem C quadratic step: drop the nonzero hypothesis  (build failed, 48s)
+PASS T4 residue step: conclusion weakened to q ∣ (m - m′)  (build failed, 44s)
+restored: build succeeded
+
+SUMMARY: 6/6 as expected
+   PASS baseline (no defect)
+   PASS T1 res7 uses x^2 instead of C(x,2)
+   PASS T2 q=7 polynomial coefficient -19208 -> -19209
+   PASS T3 Theorem C quadratic step: drop the nonzero hypothesis
+   PASS T4 residue step: conclusion weakened to q ∣ (m - m′)
+   PASS restored tree builds again
