@@ -18,7 +18,7 @@ ax=$(lake env lean checks/Axioms.lean 2>&1); ast=$?
 printf '%s\n' "$ax"
 [ "$ast" -eq 0 ] || fail "axiom print (exit $ast)"
 printf '%s\n' "$ax" | grep -qE '(^|:)[[:space:]]*error' && fail "Lean reported an error in checks/Axioms.lean"
-n=$(printf '%s\n' "$ax" | grep -cE "depends on (axioms|any axioms)")
+n=$(printf '%s\n' "$ax" | grep -cE "^'PaperCLN7\..*(depends on|does not depend)")
 [ "$n" -eq 11 ] || fail "expected 11 axiom reports, found $n"
 bad=$(printf '%s\n' "$ax" | grep -E "depends on axioms" | grep -vF '[propext, Classical.choice, Quot.sound]' \
       | grep -vF '[propext]' | grep -vF '[Quot.sound]' | grep -vF '[propext, Quot.sound]' \
